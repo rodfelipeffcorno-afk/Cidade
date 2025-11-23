@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brasil Cidade Grande — Portfólio Oficial</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        background:#000;
+        color:#fff;
+        overflow-x:hidden;
+    }/* Fundo de vídeo */
+#video-bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    object-fit:cover;
+    opacity:0.25;
+    filter:blur(2px);
+}
+
+header{
+    width:100%;
+    padding:40px 0;
+    text-align:center;
+}
+header h1{
+    font-size:3rem;
+    letter-spacing:2px;
+    font-weight:900;
+}
+header p{
+    font-size:1.2rem;
+    opacity:.8;
+}
+
+/* Contador */
+#contador{
+    margin-top:20px;
+    font-size:2rem;
+    font-weight:bold;
+    text-align:center;
+}
+
+/* Seções */
+section{
+    width:100%;
+    max-width:1200px;
+    margin:70px auto;
+    padding:20px;
+    background:rgba(255,255,255,0.05);
+    border-radius:12px;
+    backdrop-filter:blur(8px);
+    box-shadow:0 0 20px rgba(255,255,255,0.05);
+}
+section h2{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+section p{
+    font-size:1.1rem;
+    line-height:1.6;
+    opacity:.9;
+}
+
+footer{
+    margin-top:80px;
+    padding:30px;
+    text-align:center;
+    opacity:.6;
+}
+
+</style>
+</head>
+<body><!-- Vídeo de fundo --><iframe id="video-bg" src="https://www.youtube.com/embed/Pb3fDYabmGk?autoplay=1&mute=1&loop=1&playlist=Pb3fDYabmGk" frameborder="0" allow="autoplay"></iframe><header>
+    <h1>Brasil Cidade Grande</h1>
+    <p>A Cidade Acorda — 25/01/2026</p>
+</header><div id="contador">Carregando...</div><section>
+    <h2>Sobre a Cidade</h2>
+    <p>
+        Brasil Cidade Grande é um servidor totalmente projetado para oferecer a experiência mais realista possível,
+        com sistemas únicos, jogabilidade fluida e uma comunidade ativa. Tudo foi criado pensando no jogador e no
+        crescimento da cidade.
+    </p>
+</section><section>
+    <h2>Sistemas Exclusivos</h2>
+    <p>
+        • Sistema de empregos realista<br>
+        • Economia viva<br>
+        • Polícia e facções completas<br>
+        • Inventário avançado<br>
+        • Casas e empresas funcionais<br>
+        • Personagens com evolução dinâmica<br>
+        • Eventos automáticos<br>
+        • Veículos com danos reais<br>
+        • Mecânica e lava-jato ativos<br>
+        • Sistema de fome, sede e humor<br>
+        • Banco, cartão, pix e investimentos<br>
+        • Whitelist profunda e baseada em RP
+    </p>
+</section><section>
+    <h2>Experiência do Jogador</h2>
+    <p>
+        Dentro da cidade, cada ação importa. Cada história é construída pelos próprios moradores, criando um ambiente
+        vivo, imprevisível e sempre em evolução.
+    </p>
+</section><footer>
+    Copyright © Brasil Cidade Grande — Todos os direitos reservados
+</footer><script>
+// Contador regressivo
+const dataAlvo = new Date("Jan 25, 2026 00:00:00").getTime();
+
+setInterval(() =>{
+    const agora = new Date().getTime();
+    const distancia = dataAlvo - agora;
+
+    const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+    const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+    document.getElementById("contador").innerHTML = `${dias} dias ${horas} horas ${minutos} minutos ${segundos} segundos`;
+}, 1000);
+</script></body>
+</html>
